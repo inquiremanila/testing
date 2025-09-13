@@ -1,0 +1,39 @@
+# 301 Redirects for SEO preservation - old URLs to new hierarchical structure
+
+# Main Services (Who We Serve)
+/business-automation                     /navigation-menu/whoweserve/business-automation                   301
+/mobile-app-development                  /navigation-menu/whoweserve/mobile-application-development       301
+/web-application-development             /navigation-menu/whoweserve/web-application-development          301
+/website-development                     /navigation-menu/whoweserve/web-development                      301
+/seo-services                           /navigation-menu/whoweserve/seo-solutions                        301
+
+# Business Automation Sub-services
+/business-automation/sales-process-automation      /navigation-menu/whoweserve/business-automation/sales-process-automation           301
+/business-automation/marketing-automation          /navigation-menu/whoweserve/business-automation/marketing-automation              301
+/business-automation/customer-support-automation   /navigation-menu/whoweserve/business-automation/customer-service-automation       301
+/business-automation/hr-automation                 /navigation-menu/whoweserve/business-automation/hr-automation                     301
+/business-automation/finance-automation            /navigation-menu/whoweserve/business-automation/finance-automation               301
+/business-automation/inventory-management-automation /navigation-menu/whoweserve/business-automation/operations-automation           301
+
+# Company Pages (About Tepa)
+/learn-about-tepa                       /navigation-menu/about-tepa/learn-about-tepa                     301
+/investors                              /navigation-menu/about-tepa/investors                            301
+/careers                                /navigation-menu/about-tepa/careers/careers                      301
+/careers/:slug                          /navigation-menu/about-tepa/careers/:slug                        301
+
+# Resources
+/articles                               /navigation-menu/resources/articles/articles                     301
+/articles/:slug                         /navigation-menu/resources/articles/:slug                        301
+/events                                 /navigation-menu/resources/events/events                         301
+/events/:slug                           /navigation-menu/resources/events/:slug                          301
+/volunteer-with-us                      /navigation-menu/resources/volunteer-with-us                     301
+
+# Contact Pages
+/contact-us/sales                       /navigation-menu/about-tepa/contact-us/sales                     301
+/contact-us/support                     /navigation-menu/about-tepa/contact-us/support                   301
+/contact-us/event-hosting               /navigation-menu/about-tepa/contact-us/event-hosting             301
+/contact-us/investors                   /navigation-menu/about-tepa/contact-us/investors                 301
+/contact-us/careers                     /navigation-menu/about-tepa/contact-us/careers                   301
+
+# Legacy routes
+/who-we-serve                           /navigation-menu/whoweserve/business-automation                  301

@@ -1,0 +1,91 @@
+I have a Vite + React project that currently serves a mix of static pages and dynamic content (such as articles, events, and careers). I want to make the site fully SEO-friendly by pre-rendering every route — both static and dynamic — into a dedicated static HTML file at build time, while still allowing React to handle client-side interactivity.
+
+Key Requirements
+1. Preserve Design
+
+All existing layout and styling must remain unchanged.
+
+2. Dynamic Content Source
+
+Dynamic content (articles, events, careers) is stored in individual files (one file per entry).
+
+Each entry must be pre-rendered into its own dedicated HTML page.
+
+3. Pre-rendering
+
+At build time, generate a static HTML file for:
+
+Every static route
+
+Every dynamic entry (article, event, career)
+
+4. SEO & Crawlability
+
+The generated site must be fully crawlable by search engines.
+
+Friendly URLs must remain exactly as they are today (e.g. tepasolutions.asia/mobile-app-development, tepasolutions.asia/articles/big-tech-news-2025-major-developments).
+
+Each page should include the correct <title>, <meta> tags, and be structured for SEO.
+
+5. Sitemap Generation
+
+A sitemap must be generated automatically during build, containing all static and dynamic pages.
+
+A robots.txt file must reference the sitemap.
+
+6. Folder & Route Structure (Navigation-Driven)
+
+The source code and output folders should follow a navigation-aligned structure. Each top-level navigation section (e.g. “Who We Serve”, “About Tepa”, “Resources”) has its own folder, with sub-menu items organized inside. This keeps the codebase clean and aligned with URLs.
+
+Example (not exhaustive):
+
+/NavigationMenu                 <-- global navigation components
+
+/whoweserve
+  /businessautomation
+    index.tsx                   <-- /whoweserve/businessautomation
+    allautomation.tsx           <-- /whoweserve/businessautomation/allautomation
+  mobileappdevelopment.tsx      <-- /whoweserve/mobileappdevelopment
+  webapplicationdevelopment.tsx <-- /whoweserve/webapplicationdevelopment
+
+/abouttepa
+  learnabouttepa.tsx            <-- /abouttepa/learnabouttepa
+  /careers
+    index.tsx                   <-- /abouttepa/careers
+    intern-frontend-developer.tsx
+    intern-backend-developer.tsx
+    intern-article-writer.tsx
+    intern-seo-specialist.tsx
+    intern-admin-assistant.tsx
+    intern-business-development.tsx
+    contract-mobile-app-developer.tsx
+    contract-ios-developer.tsx
+    contract-backend-developer.tsx
+
+/resources
+  /articles-and-insights
+    index.tsx
+    iphone-17-review-philippines-pricing-release.tsx
+    quantum-chip-technology-breakthrough-2025.tsx
+    big-tech-news-2025-major-developments.tsx
+    top-10-ai-video-generation-tools-comparison-2025.tsx
+
+/events
+  free-introduction-roblox-game-development.tsx
+  introduction-to-html-and-css.tsx
+  introduction-to-website-funnel.tsx
+
+index.tsx                       <-- homepage
+
+
+This structure ensures that:
+
+Navigation items map 1:1 to folders
+
+URLs remain consistent and SEO-friendly
+
+SSG tools can easily generate static HTML for each route
+
+7. Client-Side Interactivity
+
+Although all pages are pre-rendered as static HTML, React must hydrate on load so that interactive components (forms, animations, dynamic UI) continue working exactly as they do now.

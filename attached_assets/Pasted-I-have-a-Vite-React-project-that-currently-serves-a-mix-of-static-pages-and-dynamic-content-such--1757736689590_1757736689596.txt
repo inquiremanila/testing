@@ -1,0 +1,71 @@
+I have a Vite + React project that currently serves a mix of static pages and dynamic content (such as articles, events, and careers). I want to make the site fully SEO-friendly by pre-rendering every route — both static and dynamic — into a dedicated static HTML file at build time, while still allowing React to handle client-side interactivity.
+
+Key Requirements
+
+Preserve Design
+
+All existing layout and styling must remain unchanged.
+
+Dynamic Content Source
+
+Dynamic content (articles, events, careers) is stored in individual files — one file per entry.
+
+Each entry should be pre-rendered into its own dedicated HTML page.
+
+Pre-rendering
+
+At build time, generate a static HTML file for:
+
+Every static route
+
+Every dynamic entry (article, event, career)
+
+SEO & Crawlability
+
+The generated site must be fully crawlable by search engines.
+
+Friendly URLs must remain exactly as they are today (e.g. tepasolutions.asia/mobile-app-development, tepasolutions.asia/articles/big-tech-news-2025-major-developments).
+
+Each page should include correct <title>, <meta> tags, and be structured for SEO.
+
+Sitemap Generation
+
+A sitemap should be generated automatically during build, containing both static and dynamic pages.
+
+A robots.txt file should reference the sitemap.
+
+Folder & Route Structure
+
+The output folder and route structure should follow this hierarchy (examples shown, not exhaustive):
+
+/NavigationMenu
+/whoweserve/businessautomation/(Allautomation)
+/whoweserve/mobileappdevelopment
+/whoweserve/webapplicationdevelopment
+/abouttepa/learnabouttepa
+/abouttepa/careers
+/resources/articles-and-insights
+
+/careers/intern-frontend-developer
+/careers/intern-backend-developer
+/careers/intern-article-writer
+/careers/intern-seo-specialist
+/careers/intern-admin-assistant
+/careers/intern-business-development
+/careers/contract-mobile-app-developer
+/careers/contract-ios-developer
+/careers/contract-backend-developer
+
+/events/free-introduction-roblox-game-development
+/events/introduction-to-html-and-css
+/events/introduction-to-website-funnel
+
+/articles/iphone-17-review-philippines-pricing-release
+/articles/quantum-chip-technology-breakthrough-2025
+/articles/big-tech-news-2025-major-developments
+/articles/top-10-ai-video-generation-tools-comparison-2025
+
+
+Client-Side Interactivity
+
+Although the pages are pre-rendered as static HTML, React must hydrate on load so that interactive components continue working as they do now.
